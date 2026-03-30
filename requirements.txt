@@ -1,0 +1,12 @@
+# Solo librería estándar de Python 3.6+
+# No se requieren instalaciones adicionales
+
+# Módulos utilizados (todos incluidos en Python stdlib):
+# hashlib   - SHA-256, PBKDF2-HMAC
+# hmac      - HMAC-SHA256
+# secrets   - Generación segura de tokens
+# ssl       - TLS/SSL context
+# base64    - Codificación Base64
+# os        - os.urandom (CSPRNG)
+# json      - Serialización de datos
+# datetime  - Marcas de tiempo
